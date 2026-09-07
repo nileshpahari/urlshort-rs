@@ -1,0 +1,2 @@
+1	google.com	7
+0	yahoo.com	7
